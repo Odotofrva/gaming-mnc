@@ -1,18 +1,18 @@
 <!DOCTYPE html>
 <html lang="en">
-<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#080a0a"><meta name="description" content="MENOCLONE GAMING — independent game development, original worlds, and SUPER ONETO."><title>MENOCLONE GAMING | Originality Has Origins</title><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="glitch-ufo.css"><link rel="stylesheet" href="development-gallery.css"></head>
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#080a0a"><meta name="description" content="MENOCLONE GAMING — independent game development, original worlds, and SUPER ONETO."><title>MENOCLONE GAMING | Originality Has Origins</title><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="glitch-ufo.css"></head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <div class="scrollmeter" aria-hidden="true"></div>
 <header class="nav" id="top">
-  <a class="brand" href="#home" aria-label="MENOCLONE Gaming home"><img src="assets/logo.webp" alt="MENOCLONE"><span>G A M I N G</span></a>
+  <a class="brand" href="#home" aria-label="MENOCLONE Gaming home"><img src="assets/menoclone-ufo-logo.webp" alt="MENOCLONE GAMING"><span>G A M I N G</span></a>
   <button class="menu" aria-label="Open navigation" aria-expanded="false"> <span></span><span></span> </button>
   <nav aria-label="Main navigation">
-    <a href="#home" class="active">Home</a><a href="#oneto">Super Oneto</a><a href="#studio">Studio</a><a href="#gallery">Game Gallery</a>
+    <a href="#home" class="active">Home</a><a href="#oneto">Super Oneto</a><a href="#studio">Studio</a>
   </nav>
   <button class="motion" type="button" aria-label="Turn visual effects off" aria-pressed="true"><span class="motion-dot"></span> FX <span class="motion-state">ON</span></button>
 </header>
-<div class="ufo-flight" aria-hidden="true"><div class="ufo-beam"></div><div class="ufo"><div class="ufo-dome"></div><div class="ufo-body"><img src="assets/mnc-ufo-logo.webp" alt=""></div><div class="ufo-ring"></div></div><span class="ufo-tag">MENOCLONE.COM</span></div>
+<div class="ufo-flight" aria-hidden="true"><img class="floating-logo" src="assets/menoclone-ufo-logo.webp" alt=""></div>
 <main id="main">
 <section class="hero" id="home">
  <div class="hero-art" aria-hidden="true"></div><div class="hero-grid" aria-hidden="true"></div><canvas id="particles" aria-hidden="true"></canvas><div class="scan" aria-hidden="true"></div>
@@ -20,7 +20,7 @@
    <div class="eyebrow"><span class="pulse"></span> INDEPENDENT GAME STUDIO <span class="divider"></span> NYC</div>
    <h1 data-glitch="ORIGINALITY HAS ORIGINS.">ORIGINALITY<br><span>HAS ORIGINS.</span></h1>
    <p>Original worlds. Independent games. A new generation of game development. Built by MENOCLONE.</p>
-   <div class="hero-actions"><a class="btn primary" href="#oneto">Discover SUPER ONETO</a><a class="btn secondary" href="#gallery"><span class="mini-play">✦</span> Game Gallery</a></div>
+   <div class="hero-actions"><a class="btn primary" href="#oneto">Discover SUPER ONETO</a><a class="btn secondary" href="#studio"><span class="mini-play">✦</span> Explore the studio</a></div>
  </div>
  <div class="hero-bottom"><div class="hero-index"><span class="cross">+</span> <div><b>SUPER ONETO</b><small>Featured game · concept artwork</small></div></div><a class="scrollcue" href="#oneto">SCROLL TO EXPLORE <span></span></a></div>
 </section>
@@ -28,14 +28,14 @@
 <section class="section game-section" id="oneto">
   <div class="section-heading reveal"><p class="kicker"><span></span> THE FLAGSHIP PROJECT</p><h2>SUPER <em>ONETO</em></h2><div class="status"><i></i> IN DEVELOPMENT</div></div>
   <div class="game-layout">
-    <button class="poster tilt reveal" data-open="art" aria-label="Open SUPER ONETO cover art"><img src="assets/oneto-cover.webp" alt="SUPER ONETO concept cover featuring the three-eyed hero in a low-poly city"><span class="poster-caption">VIEW COVER ART <span>+</span></span></button>
+    <div class="poster tilt reveal"><img src="assets/oneto-cover.webp" alt="SUPER ONETO concept cover featuring the three-eyed hero in a low-poly city"><span class="poster-caption">SUPER ONETO COVER ART <span>✦</span></span></div>
     <div class="game-info reveal">
       <p class="kicker green">ONE HERO. THREE EYES. ONE PURPOSE.</p><h3>See beyond<br>the ordinary.</h3>
       <p>Enter an original open-world adventure centered on ONETO, a three-eyed guardian navigating a world of challenges, choices and discovery. His third eye, JaiiMi, guides him toward doing good.</p>
       <div class="game-meta"><div><small>GENRE</small><strong>Open-world action adventure</strong></div><div><small>ENGINE</small><strong>Godot</strong></div><div><small>VISUAL STYLE</small><strong>Stylized low-poly 3D</strong></div><div><small>STATUS</small><strong>Prototype development</strong></div></div>
       <div class="tabs" role="tablist" aria-label="Explore game concepts"><button role="tab" aria-selected="true" aria-controls="concept-panel" id="tab-world" data-tab="world">World</button><button role="tab" aria-selected="false" aria-controls="concept-panel" id="tab-missions" data-tab="missions">Missions</button><button role="tab" aria-selected="false" aria-controls="concept-panel" id="tab-character" data-tab="character">Character</button></div>
       <div class="tab-panel" role="tabpanel" id="concept-panel" aria-labelledby="tab-world"><h4>Explore the unknown</h4><p>Discover new locations and encounter challenges in a connected world. Exploration, progress and resourceful decisions are the core design goals.</p></div>
-      <button class="btn primary" data-open="gallery">Explore concept gallery</button>
+      <a class="btn primary" href="#studio">View development roadmap</a>
     </div>
   </div>
 </section>
@@ -48,22 +48,8 @@
   <div class="projects reveal"><div><span>ALSO EXPLORING</span><h3>Beyond9D</h3><p>UFO survival game development</p></div><div><span>ALSO EXPLORING</span><h3>OpenVoltz7</h3><p>Automotive-inspired game development</p></div></div>
 </div>
 </section>
-<section class="section gallery-section" id="gallery">
- <div class="section-heading reveal"><div><p class="kicker"><span></span> THE MAKING OF SUPER ONETO</p><h2>BUILT FROM <em>THE ORIGIN.</em></h2></div><div class="status"><i></i> DEVELOPMENT GALLERY</div></div>
- <div class="gallery-intro reveal"><p>These are the references, poses and world studies shaping the actual SUPER ONETO game. Every image moves the project closer to a playable world.</p><span>CONCEPT → CHARACTER → PROTOTYPE</span></div>
- <div class="dev-gallery">
-  <button class="dev-card dev-card-wide reveal" data-open="dev-gallery" data-gallery-index="0"><img src="assets/dev-city-hero.png" alt="SUPER ONETO city hero concept art"><span><b>WORLD DIRECTION</b><small>NYC-inspired hero environment</small></span></button>
-  <button class="dev-card reveal" data-open="dev-gallery" data-gallery-index="1"><img src="assets/dev-turnaround.png" alt="ONETO front and back character turnaround"><span><b>CHARACTER TURNAROUND</b><small>Front and back production reference</small></span></button>
-  <button class="dev-card reveal" data-open="dev-gallery" data-gallery-index="2"><img src="assets/dev-tpose.png" alt="ONETO monochrome T-pose reference"><span><b>RIGGING REFERENCE</b><small>Monochrome T-pose for 3D setup</small></span></button>
-  <button class="dev-card reveal" data-open="dev-gallery" data-gallery-index="3"><img src="assets/dev-apose.png" alt="ONETO low-poly A-pose reference"><span><b>ANIMATION SETUP</b><small>A-pose for animation and rigging</small></span></button>
-  <button class="dev-card reveal" data-open="dev-gallery" data-gallery-index="4"><img src="assets/dev-sphere.png" alt="ONETO holding an invisible sphere pose"><span><b>INTERACTION STUDY</b><small>Power and object interaction pose</small></span></button>
-  <button class="dev-card dev-card-wide reveal" data-open="dev-gallery" data-gallery-index="5"><img src="assets/dev-attack.png" alt="ONETO lunging punch action pose"><span><b>ACTION LANGUAGE</b><small>Combat movement and gameplay silhouette</small></span></button>
- </div>
- <div class="gallery-footer-line reveal"><span>SUPER ONETO / ASSET PRODUCTION</span><a href="#oneto">Return to game overview <b>↗</b></a></div>
-</section>
 <section class="final-cta reveal"><div><p class="kicker">THE NEXT LEVEL</p><h2>ORIGINALITY<br><em>HAS ORIGINS.</em></h2><p>Follow the journey from concept to creation.</p><a class="btn primary" href="#home">Return to home</a></div><div class="cta-art" aria-hidden="true"></div></section>
 </main>
-<footer><a href="#home" class="brand"><img src="assets/logo.webp" alt="MENOCLONE"><span>G A M I N G</span></a><p>Independent game development & original worlds<br><small>© 2026 MENOCLONE. All rights reserved.</small></p><nav aria-label="Footer navigation"><a href="#oneto">SUPER ONETO</a><a href="#studio">Studio</a><a href="#gallery">Game Gallery</a></nav></footer>
-<dialog id="gallery-dialog" aria-labelledby="gallery-title"><div class="dialog-top"><div><p class="kicker green">SUPER ONETO</p><h2 id="gallery-title">Concept gallery</h2></div><button class="close" aria-label="Close gallery">×</button></div><div class="gallery-stage"><button class="prev" aria-label="Previous artwork">‹</button><img id="gallery-img" alt=""><button class="next" aria-label="Next artwork">›</button></div><div class="gallery-footer"><div><b id="gallery-name"></b><p id="gallery-desc"></p></div><div class="gallery-dots" aria-label="Choose artwork"></div></div></dialog>
+<footer><a href="#home" class="brand"><img src="assets/menoclone-ufo-logo.webp" alt="MENOCLONE GAMING"><span>G A M I N G</span></a><p>Independent game development & original worlds<br><small>© 2026 MENOCLONE. All rights reserved.</small></p><nav aria-label="Footer navigation"><a href="#oneto">SUPER ONETO</a><a href="#studio">Studio</a></nav></footer>
 <script src="app.js"></script>
 </body></html>
